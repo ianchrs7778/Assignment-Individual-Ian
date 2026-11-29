@@ -1,0 +1,1566 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
+
+
+/* =========================================================
+1. RESET & GLOBAL SETTINGS
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --cream: #f4eedc;
+    --cream-dark: #ebe2cc;
+
+    --brown: #29251f;
+    --brown-light: #51493f;
+
+    --accent: #604b32;
+    --gold: #806b48;
+
+    --line: #b9aa8d;
+    --line-light: #d1c5ad;
+
+    --font-heading: "Manrope", sans-serif;
+    --font-body: "Inter", sans-serif;
+
+    --page-width: 1180px;
+    --content-width: 1050px;
+
+    --heading-size: clamp(68px, 7.5vw, 100px);
+    --heading-spacing: -4px;
+}
+
+body {
+    background: var(--cream);
+    color: var(--brown);
+
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea {
+    font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--brown);
+    font-family: var(--font-heading);
+    font-weight: 800;
+}
+
+
+/* =========================================================
+2. HEADER & NAVIGATION
+========================================================= */
+
+header {
+    width: 100%;
+    padding: 25px 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid var(--line-light);
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--brown);
+
+    font-family: var(--font-heading);
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+nav a {
+    position: relative;
+
+    color: var(--brown-light);
+
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+
+    transition: 0.25s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--brown);
+}
+
+nav a.active::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -9px;
+
+    height: 2px;
+    background: var(--brown);
+}
+
+
+/* =========================================================
+3. COMMON PAGE SETTINGS
+========================================================= */
+
+.page,
+.education-page,
+.gallery-page {
+    width: 88%;
+    max-width: var(--page-width);
+    margin: 0 auto;
+}
+
+.section-label {
+    margin-bottom: 13px;
+
+    color: var(--gold);
+
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+4. CONSISTENT MAIN PAGE HEADINGS
+   HOME / BACKGROUND / EDUCATION / GALLERY / CONTACT
+========================================================= */
+
+.hero h1,
+.page-heading h1,
+.education-heading h1,
+.gallery-heading h1,
+.contact-intro h2 {
+    color: var(--brown);
+
+    font-family: var(--font-heading);
+    font-size: var(--heading-size);
+    font-weight: 800;
+
+    line-height: 0.98;
+    letter-spacing: var(--heading-spacing);
+}
+
+.hero h1 span,
+.gallery-heading h1 span {
+    display: block;
+    color: var(--accent);
+}
+
+
+/* =========================================================
+5. HOME — HERO
+========================================================= */
+
+.hero {
+    width: 88%;
+    max-width: var(--page-width);
+
+    margin: 75px auto 105px;
+
+    display: grid;
+    grid-template-columns: 1fr 0.78fr;
+
+    gap: 75px;
+    align-items: center;
+}
+
+.hero-label {
+    margin-bottom: 17px;
+
+    color: var(--gold);
+
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.hero h1 {
+    margin-bottom: 27px;
+}
+
+.hero-description {
+    max-width: 540px;
+    margin-bottom: 32px;
+
+    color: var(--brown-light);
+
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 14px 25px;
+
+    border: 1px solid var(--brown);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: 0.25s ease;
+}
+
+.hero-button:hover {
+    background: var(--brown);
+    color: var(--cream);
+}
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    max-height: 590px;
+
+    object-fit: cover;
+    border: 1px solid var(--line);
+}
+
+.image-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+
+    padding: 8px 12px;
+
+    background: var(--cream);
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================================
+6. HOME — ABOUT
+========================================================= */
+
+.home-about {
+    width: 88%;
+    max-width: var(--content-width);
+
+    margin: 0 auto 105px;
+    padding: 65px 0;
+
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 40px;
+}
+
+.home-about-number {
+    color: var(--gold);
+    font-size: 24px;
+}
+
+.home-about-content {
+    max-width: 760px;
+}
+
+.home-about-content h2 {
+    margin-bottom: 24px;
+
+    font-size: clamp(46px, 5vw, 62px);
+    line-height: 1.05;
+    letter-spacing: -2.5px;
+}
+
+.home-about-text {
+    max-width: 680px;
+
+    color: var(--brown-light);
+
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+7. HOME — FAVOURITE SONG
+========================================================= */
+
+.audio-section {
+    width: 88%;
+    max-width: var(--content-width);
+
+    margin: 0 auto 105px;
+    padding: 65px 0 70px;
+
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.audio-heading {
+    width: 100%;
+}
+
+.audio-heading .section-label {
+    margin-bottom: 0;
+}
+
+.audio-card {
+    width: 100%;
+    min-height: 220px;
+
+    padding: 45px 50px;
+
+    background: var(--cream-dark);
+    border: 1px solid var(--line);
+
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    transition: 0.25s ease;
+}
+
+.audio-card:hover {
+    border-color: var(--gold);
+}
+
+.audio-icon {
+    width: 110px;
+    height: 110px;
+    flex-shrink: 0;
+    overflow: hidden;
+
+    border: 1px solid var(--line);
+}
+
+.audio-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.audio-details {
+    flex: 1;
+}
+
+.audio-small-title {
+    margin-bottom: 9px;
+
+    color: var(--gold);
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.audio-details h3 {
+    margin-bottom: 10px;
+
+    font-size: 31px;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+}
+
+.audio-description {
+    margin-bottom: 20px;
+
+    color: var(--brown-light);
+
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.audio-details audio {
+    width: 100%;
+    max-width: 650px;
+    height: 42px;
+}
+
+
+/* =========================================================
+8. HOME — EXPLORE
+========================================================= */
+
+.home-links {
+    width: 88%;
+    max-width: var(--content-width);
+
+    margin: 0 auto 105px;
+}
+
+.home-link-heading {
+    margin-bottom: 34px;
+}
+
+.home-link-heading h2 {
+    font-size: 52px;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.home-link-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    border-top: 1px solid var(--line);
+}
+
+.home-link-card {
+    min-height: 135px;
+    padding: 29px;
+
+    border-bottom: 1px solid var(--line);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    transition: 0.25s ease;
+}
+
+.home-link-card:nth-child(odd) {
+    border-right: 1px solid var(--line);
+}
+
+.home-link-card:hover {
+    background: var(--cream-dark);
+}
+
+.home-link-card h3 {
+    margin-bottom: 6px;
+
+    font-size: 26px;
+    line-height: 1.25;
+    letter-spacing: -0.5px;
+}
+
+.home-link-card p {
+    color: var(--brown-light);
+    font-size: 14px;
+}
+
+.home-link-card strong {
+    font-size: 23px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+9. BACKGROUND — HEADING
+========================================================= */
+
+.page-heading {
+    max-width: 900px;
+    padding: 80px 0 70px;
+}
+
+.page-heading h1 {
+    margin-bottom: 25px;
+}
+
+.page-heading > p:last-child {
+    max-width: 700px;
+
+    color: var(--brown-light);
+
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+10. BACKGROUND — PROFILE
+========================================================= */
+
+.content-grid {
+    padding-bottom: 105px;
+
+    display: grid;
+    grid-template-columns: 0.82fr 1.18fr;
+
+    gap: 70px;
+    align-items: start;
+}
+
+.profile-image img {
+    width: 100%;
+    max-height: 640px;
+
+    object-fit: cover;
+    border: 1px solid var(--line);
+}
+
+.profile-content {
+    padding-top: 10px;
+}
+
+.profile-content h2 {
+    margin-bottom: 24px;
+
+    font-size: clamp(43px, 4.5vw, 60px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+}
+
+.profile-content > p:not(.section-label) {
+    max-width: 620px;
+    margin-bottom: 38px;
+
+    color: var(--brown-light);
+
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+.info-list {
+    border-top: 1px solid var(--line);
+}
+
+.info-list > div {
+    padding: 18px 0;
+
+    border-bottom: 1px solid var(--line);
+
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.info-list span {
+    color: var(--gold);
+
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.info-list strong {
+    font-size: 15px;
+    font-weight: 600;
+    text-align: right;
+}
+
+
+/* =========================================================
+11. EDUCATION — HEADING
+========================================================= */
+
+.education-heading {
+    max-width: 900px;
+    padding: 80px 0 75px;
+}
+
+.education-heading h1 {
+    margin-bottom: 25px;
+}
+
+.education-heading > p:last-child {
+    max-width: 680px;
+
+    color: var(--brown-light);
+
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+12. EDUCATION — TIMELINE
+========================================================= */
+
+.education-timeline {
+    border-top: 1px solid var(--line);
+}
+
+.education-item {
+    padding: 50px 0;
+
+    border-bottom: 1px solid var(--line);
+
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    gap: 30px;
+}
+
+.education-number {
+    padding-top: 8px;
+
+    color: var(--gold);
+    font-size: 21px;
+}
+
+.education-content {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 45px;
+}
+
+.education-year {
+    color: var(--accent);
+
+    font-family: var(--font-heading);
+    font-size: 39px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.education-label {
+    margin-bottom: 9px;
+
+    color: var(--gold);
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.education-details h2 {
+    margin-bottom: 14px;
+
+    font-size: 35px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.education-details > p:last-child {
+    max-width: 600px;
+
+    color: var(--brown-light);
+
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+13. EDUCATION — QUOTE
+========================================================= */
+
+.education-quote {
+    max-width: 850px;
+    margin: 90px auto 110px;
+
+    text-align: center;
+}
+
+.quote-mark {
+    margin-bottom: 5px;
+
+    color: var(--gold);
+
+    font-family: var(--font-heading);
+    font-size: 70px;
+    line-height: 0.6;
+}
+
+.education-quote p {
+    font-family: var(--font-heading);
+    font-size: 29px;
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+14. GALLERY — HEADING
+========================================================= */
+
+.gallery-heading {
+    max-width: 900px;
+    padding: 75px 0 65px;
+}
+
+.gallery-heading .section-label {
+    margin-bottom: 14px;
+}
+
+.gallery-heading h1 {
+    margin-bottom: 25px;
+}
+
+.gallery-heading > p:last-child {
+    max-width: 700px;
+
+    color: var(--brown-light);
+
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+15. GALLERY — FEATURED VIDEO
+========================================================= */
+
+.featured-video-section {
+    padding-bottom: 100px;
+}
+
+.featured-video-top {
+    margin-bottom: 30px;
+}
+
+.featured-video-top h2 {
+    font-size: clamp(48px, 5vw, 65px);
+    line-height: 1;
+    letter-spacing: -2px;
+}
+
+.gallery-video {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.gallery-video video {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 4 / 3;
+
+    object-fit: cover;
+
+    background: var(--brown);
+    border: 1px solid var(--line);
+}
+
+
+/* =========================================================
+16. GALLERY — VIDEO CAPTION
+========================================================= */
+
+.video-caption {
+    max-width: 950px;
+    margin: 24px auto 0;
+    padding-top: 22px;
+
+    border-top: 1px solid var(--line);
+
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.caption-label {
+    margin-bottom: 6px;
+
+    color: var(--gold);
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.video-caption h3 {
+    font-size: 29px;
+    letter-spacing: -0.5px;
+}
+
+.video-caption > p {
+    max-width: 400px;
+
+    color: var(--brown-light);
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+17. GALLERY — PHOTOGRAPHS
+========================================================= */
+
+.photo-gallery-section {
+    padding: 80px 0 100px;
+    border-top: 1px solid var(--line);
+}
+
+.photo-gallery-heading {
+    margin-bottom: 45px;
+}
+
+.photo-gallery-heading h2 {
+    font-size: clamp(50px, 5.5vw, 72px);
+    line-height: 1;
+    letter-spacing: -2.5px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px 42px;
+}
+
+.gallery-item:nth-child(even) {
+    margin-top: 75px;
+}
+
+.gallery-image {
+    overflow: hidden;
+    border: 1px solid var(--line);
+}
+
+.gallery-image img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    object-fit: cover;
+
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover .gallery-image img {
+    transform: scale(1.025);
+}
+
+.gallery-caption {
+    padding-top: 17px;
+    margin-top: 14px;
+
+    border-top: 1px solid var(--line);
+}
+
+.gallery-caption h3 {
+    margin-bottom: 7px;
+
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+.gallery-caption p:last-child {
+    max-width: 450px;
+
+    color: var(--brown-light);
+
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+18. GALLERY — ENDING
+========================================================= */
+
+.gallery-ending {
+    max-width: 800px;
+    margin: 0 auto 110px;
+    padding: 70px 0;
+
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+
+    text-align: center;
+}
+
+.gallery-ending-label {
+    margin-bottom: 12px;
+
+    color: var(--gold);
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.gallery-ending h2 {
+    margin-bottom: 17px;
+
+    font-size: 46px;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.gallery-ending > p:last-child {
+    max-width: 600px;
+    margin: 0 auto;
+
+    color: var(--brown-light);
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+19. CONTACT — CONTENT
+========================================================= */
+
+.contact-grid {
+    padding-bottom: 110px;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+
+    gap: 85px;
+}
+
+.contact-intro h2 {
+    margin-bottom: 22px;
+}
+
+.contact-intro > p:not(.section-label) {
+    max-width: 500px;
+    margin-bottom: 38px;
+
+    color: var(--brown-light);
+
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+.contact-info {
+    border-top: 1px solid var(--line);
+}
+
+.contact-info > div {
+    padding: 18px 0;
+
+    border-bottom: 1px solid var(--line);
+
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.contact-info span {
+    color: var(--gold);
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.contact-info strong {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+20. CONTACT — FORM
+========================================================= */
+
+.contact-form {
+    padding: 40px;
+
+    background: var(--cream-dark);
+    border: 1px solid var(--line);
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin-bottom: 8px;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin-bottom: 23px;
+    padding: 15px 16px;
+
+    background: var(--cream);
+    border: 1px solid var(--line);
+    outline: none;
+
+    color: var(--brown);
+    font-size: 14px;
+
+    transition: 0.2s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--brown);
+}
+
+.contact-form textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.contact-form button {
+    align-self: flex-start;
+    padding: 14px 24px;
+
+    background: var(--brown);
+    color: var(--cream);
+
+    border: 1px solid var(--brown);
+    cursor: pointer;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    transition: 0.25s ease;
+}
+
+.contact-form button:hover {
+    background: transparent;
+    color: var(--brown);
+}
+
+
+/* =========================================================
+21. FOOTER
+========================================================= */
+
+footer {
+    width: 100%;
+    padding: 28px 6%;
+
+    border-top: 1px solid var(--line-light);
+
+    text-align: center;
+}
+
+footer p {
+    color: var(--brown-light);
+
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================================================
+22. TABLET RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    :root {
+        --heading-size: clamp(62px, 8vw, 76px);
+        --heading-spacing: -3px;
+    }
+
+    header {
+        padding: 22px 5%;
+    }
+
+    nav {
+        gap: 22px;
+    }
+
+    .hero {
+        width: 90%;
+        gap: 45px;
+    }
+
+    .audio-section,
+    .home-about,
+    .home-links {
+        width: 90%;
+    }
+
+    .audio-card {
+        padding: 40px;
+        gap: 30px;
+    }
+
+    .content-grid {
+        gap: 45px;
+    }
+
+    .education-content {
+        grid-template-columns: 155px 1fr;
+        gap: 30px;
+    }
+
+    .contact-grid {
+        gap: 50px;
+    }
+}
+
+
+/* =========================================================
+23. MOBILE RESPONSIVE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    :root {
+        --heading-size: 58px;
+        --heading-spacing: -2.5px;
+    }
+
+    header {
+        padding: 18px 5%;
+
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        width: 100%;
+
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+
+    /* HOME */
+
+    .hero {
+        width: 90%;
+        margin: 50px auto 75px;
+
+        display: flex;
+        flex-direction: column;
+        gap: 38px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-image img {
+        max-height: 520px;
+    }
+
+    .home-about {
+        width: 90%;
+
+        grid-template-columns: 1fr;
+        gap: 10px;
+
+        padding: 50px 0;
+    }
+
+    .home-about-number {
+        display: none;
+    }
+
+    .home-about-content h2 {
+        font-size: 45px;
+    }
+
+    .home-about-text {
+        font-size: 16px;
+    }
+
+
+    /* FAVOURITE SONG */
+
+    .audio-section {
+        width: 90%;
+        margin-bottom: 80px;
+        padding: 50px 0 55px;
+        gap: 25px;
+    }
+
+    .audio-card {
+        min-height: 210px;
+        padding: 35px;
+        gap: 25px;
+    }
+
+    .audio-icon {
+        width: 84px;
+        height: 84px;
+    }
+
+    .audio-details h3 {
+        font-size: 27px;
+    }
+
+    .audio-description {
+        font-size: 14px;
+    }
+
+    .audio-details audio {
+        max-width: 100%;
+    }
+
+
+    /* EXPLORE */
+
+    .home-links {
+        width: 90%;
+    }
+
+    .home-link-heading h2 {
+        font-size: 43px;
+    }
+
+    .home-link-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-link-card:nth-child(odd) {
+        border-right: none;
+    }
+
+
+    /* GENERAL PAGES */
+
+    .page,
+    .education-page,
+    .gallery-page {
+        width: 90%;
+    }
+
+    .page-heading,
+    .education-heading,
+    .gallery-heading {
+        padding: 60px 0 55px;
+    }
+
+    .page-heading > p:last-child,
+    .education-heading > p:last-child,
+    .gallery-heading > p:last-child {
+        font-size: 16px;
+    }
+
+
+    /* BACKGROUND */
+
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding-bottom: 80px;
+    }
+
+    .profile-content h2 {
+        font-size: 45px;
+    }
+
+    .profile-content > p:not(.section-label) {
+        font-size: 16px;
+    }
+
+
+    /* EDUCATION */
+
+    .education-item {
+        grid-template-columns: 1fr;
+        gap: 5px;
+        padding: 40px 0;
+    }
+
+    .education-number {
+        display: none;
+    }
+
+    .education-content {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .education-year {
+        font-size: 34px;
+    }
+
+    .education-details h2 {
+        font-size: 33px;
+    }
+
+    .education-details > p:last-child {
+        font-size: 15px;
+    }
+
+    .education-quote {
+        margin: 70px auto 85px;
+    }
+
+    .education-quote p {
+        font-size: 26px;
+    }
+
+
+    /* GALLERY */
+
+    .featured-video-top h2 {
+        font-size: 48px;
+    }
+
+    .video-caption {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .video-caption h3 {
+        font-size: 28px;
+    }
+
+    .video-caption > p {
+        font-size: 15px;
+    }
+
+    .photo-gallery-section {
+        padding-top: 60px;
+    }
+
+    .photo-gallery-heading h2 {
+        font-size: 48px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .gallery-item:nth-child(even) {
+        margin-top: 0;
+    }
+
+    .gallery-caption h3 {
+        font-size: 28px;
+    }
+
+    .gallery-caption p:last-child {
+        font-size: 15px;
+    }
+
+    .gallery-ending {
+        margin-bottom: 80px;
+        padding: 55px 0;
+    }
+
+    .gallery-ending h2 {
+        font-size: 42px;
+    }
+
+    .gallery-ending > p:last-child {
+        font-size: 15px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 55px;
+        padding-bottom: 85px;
+    }
+
+    .contact-form {
+        padding: 28px;
+    }
+}
+
+
+/* =========================================================
+24. SMALL MOBILE
+========================================================= */
+
+@media (max-width: 450px) {
+
+    :root {
+        --heading-size: 48px;
+        --heading-spacing: -2px;
+    }
+
+    .logo {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+
+    /* HOME */
+
+    .hero-description,
+    .page-heading > p:last-child,
+    .education-heading > p:last-child,
+    .gallery-heading > p:last-child {
+        font-size: 14px;
+    }
+
+    .home-about-content h2 {
+        font-size: 40px;
+    }
+
+    .home-about-text {
+        font-size: 15px;
+    }
+
+
+    /* FAVOURITE SONG */
+
+    .audio-section {
+        padding: 45px 0 50px;
+    }
+
+    .audio-card {
+        min-height: 0;
+        padding: 28px;
+
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .audio-icon {
+        width: 76px;
+        height: 76px;
+    }
+
+    .audio-details {
+        width: 100%;
+    }
+
+    .audio-details h3 {
+        font-size: 24px;
+    }
+
+    .audio-description {
+        font-size: 13px;
+    }
+
+    .audio-details audio {
+        width: 100%;
+    }
+
+
+    /* EXPLORE */
+
+    .home-link-heading h2 {
+        font-size: 39px;
+    }
+
+    .home-link-card h3 {
+        font-size: 23px;
+    }
+
+
+    /* BACKGROUND */
+
+    .profile-content h2 {
+        font-size: 39px;
+    }
+
+    .profile-content > p:not(.section-label) {
+        font-size: 15px;
+    }
+
+    .info-list > div {
+        gap: 15px;
+    }
+
+    .info-list span,
+    .info-list strong {
+        font-size: 13px;
+    }
+
+
+    /* EDUCATION */
+
+    .education-year {
+        font-size: 31px;
+    }
+
+    .education-details h2 {
+        font-size: 29px;
+    }
+
+    .education-details > p:last-child {
+        font-size: 14px;
+    }
+
+    .education-quote p {
+        font-size: 22px;
+    }
+
+
+    /* GALLERY */
+
+    .featured-video-top h2 {
+        font-size: 40px;
+    }
+
+    .video-caption h3,
+    .gallery-caption h3 {
+        font-size: 24px;
+    }
+
+    .photo-gallery-heading h2 {
+        font-size: 40px;
+    }
+
+    .gallery-ending h2 {
+        font-size: 35px;
+    }
+
+    .gallery-ending > p:last-child {
+        font-size: 14px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-form {
+        padding: 23px;
+    }
+}

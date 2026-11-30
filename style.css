@@ -618,6 +618,7 @@ nav a.active::after {
 
 .education-timeline {
     border-top: 1px solid var(--line);
+    margin-bottom: 90px;
 }
 
 .education-item {
@@ -626,8 +627,9 @@ nav a.active::after {
     border-bottom: 1px solid var(--line);
 
     display: grid;
-    grid-template-columns: 60px 1fr;
+    grid-template-columns: 60px 1fr auto;
     gap: 30px;
+    align-items: center;
 }
 
 .education-number {
@@ -641,6 +643,7 @@ nav a.active::after {
     display: grid;
     grid-template-columns: 190px 1fr;
     gap: 45px;
+    align-items: start;
 }
 
 .education-year {
@@ -677,6 +680,22 @@ nav a.active::after {
 
     font-size: 16px;
     line-height: 1.85;
+}
+
+.education-image {
+    width: 190px;
+    height: 120px;
+    padding: 8px;
+
+    background: #ffffff;
+    border: 1px solid var(--line);
+    overflow: hidden;
+}
+
+.education-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 
@@ -1125,6 +1144,12 @@ footer p {
         gap: 30px;
     }
 
+    .education-image {
+        width: 160px;
+        height: 105px;
+        padding: 6px;
+    }
+
     .contact-grid {
         gap: 50px;
     }
@@ -1297,7 +1322,8 @@ footer p {
 
     .education-item {
         grid-template-columns: 1fr;
-        gap: 5px;
+        align-items: start;
+        gap: 14px;
         padding: 40px 0;
     }
 
@@ -1320,6 +1346,13 @@ footer p {
 
     .education-details > p:last-child {
         font-size: 15px;
+    }
+
+    .education-image {
+        width: 140px;
+        height: 140px;
+        padding: 8px;
+        margin-top: 6px;
     }
 
     .education-quote {

@@ -1,24 +1,18 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Eddie Tan | Biodata</title>
 
     <link rel="stylesheet" href="style.css">
-
 </head>
 
-
 <body>
-
 
 <header>
 
@@ -26,37 +20,17 @@
         ///
     </div>
 
-
     <nav>
-
-        <a href="index.html" class="active">
-            Home
-        </a>
-
-        <a href="background.html">
-            Background
-        </a>
-
-        <a href="education.html">
-            Education
-        </a>
-
-        <a href="gallery.html">
-            Gallery
-        </a>
-
-        <a href="contact.html">
-            Contact
-        </a>
-
+        <a href="index.html" class="active">Home</a>
+        <a href="background.html">Background</a>
+        <a href="education.html">Education</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
     </nav>
 
 </header>
 
-
-
 <main>
-
 
     <!-- HERO -->
 
@@ -83,7 +57,6 @@
 
         </div>
 
-
         <div class="hero-image">
 
             <span class="image-tag">
@@ -99,8 +72,6 @@
 
     </section>
 
-
-
     <!-- ABOUT -->
 
     <section class="home-about">
@@ -108,7 +79,6 @@
         <div class="home-about-number">
             ✦
         </div>
-
 
         <div class="home-about-content">
 
@@ -125,11 +95,17 @@
                 He enjoys learning new things and trying new experiences. He believes every experience helps shape who he is.
             </p>
 
+            <!-- JAVASCRIPT INTERACTION -->
+
+            <p id="welcomeMessage"></p>
+
+            <button class="hero-button" onclick="showWelcome()">
+                Say Hello
+            </button>
+
         </div>
 
     </section>
-
-
 
     <!-- FAVOURITE SONG -->
 
@@ -143,7 +119,6 @@
 
         </div>
 
-
         <div class="audio-card">
 
             <div class="audio-icon">
@@ -152,7 +127,6 @@
                     alt="Eddie's favourite song"
                 >
             </div>
-
 
             <div class="audio-details">
 
@@ -169,15 +143,8 @@
                 </p>
 
                 <audio controls>
-
-                    <source
-                        src="song.mp3"
-                        type="audio/mpeg"
-                    >
-
-                    Your browser does not support
-                    the audio element.
-
+                    <source src="song.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
                 </audio>
 
             </div>
@@ -185,8 +152,6 @@
         </div>
 
     </section>
-
-
 
     <!-- EXPLORE -->
 
@@ -204,117 +169,45 @@
 
         </div>
 
-
         <div class="home-link-grid">
 
-
-            <a
-                href="background.html"
-                class="home-link-card"
-            >
-
+            <a href="background.html" class="home-link-card">
                 <div>
-
-                    <h3>
-                        Background
-                    </h3>
-
-                    <p>
-                        Learn more about him.
-                    </p>
-
+                    <h3>Background</h3>
+                    <p>Learn more about him.</p>
                 </div>
-
-                <strong>
-                    →
-                </strong>
-
+                <strong>→</strong>
             </a>
 
-
-
-            <a
-                href="education.html"
-                class="home-link-card"
-            >
-
+            <a href="education.html" class="home-link-card">
                 <div>
-
-                    <h3>
-                        Education
-                    </h3>
-
-                    <p>
-                        Explore the academic journey.
-                    </p>
-
+                    <h3>Education</h3>
+                    <p>Explore the academic journey.</p>
                 </div>
-
-                <strong>
-                    →
-                </strong>
-
+                <strong>→</strong>
             </a>
 
-
-
-            <a
-                href="gallery.html"
-                class="home-link-card"
-            >
-
+            <a href="gallery.html" class="home-link-card">
                 <div>
-
-                    <h3>
-                        Gallery
-                    </h3>
-
-                    <p>
-                        View photographs and memories.
-                    </p>
-
+                    <h3>Gallery</h3>
+                    <p>View photographs and memories.</p>
                 </div>
-
-                <strong>
-                    →
-                </strong>
-
+                <strong>→</strong>
             </a>
 
-
-
-            <a
-                href="contact.html"
-                class="home-link-card"
-            >
-
+            <a href="contact.html" class="home-link-card">
                 <div>
-
-                    <h3>
-                        Contact
-                    </h3>
-
-                    <p>
-                        Get in touch with him.
-                    </p>
-
+                    <h3>Contact</h3>
+                    <p>Get in touch with him.</p>
                 </div>
-
-                <strong>
-                    →
-                </strong>
-
+                <strong>→</strong>
             </a>
-
 
         </div>
 
     </section>
 
-
 </main>
-
-
 
 <footer>
 
@@ -324,7 +217,8 @@
 
 </footer>
 
+<!-- JAVASCRIPT FILE -->
+<script src="script.js"></script>
 
 </body>
-
 </html>

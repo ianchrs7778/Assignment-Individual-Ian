@@ -1099,6 +1099,14 @@ footer p {
     letter-spacing: 0.5px;
 }
 
+.site-datetime {
+    margin-top: 8px;
+    color: var(--brown-light);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+}
+
 
 /* =========================================================
 22. TABLET RESPONSIVE
